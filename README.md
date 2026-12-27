@@ -78,6 +78,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Target Encoding | Encode each categorical value with the mean target observed for its category while preserving row order. | https://www.tensortonic.com/problems/target-encoding |
 | Warmup + Linear Decay LR Schedule | Compute a learning-rate schedule with linear warmup followed by linear decay across training steps. | https://www.tensortonic.com/problems/warmup-decay-lr |
 | Implement z-Score Standardization | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. | https://www.tensortonic.com/problems/zscore-standardization |
+| Move an Agent on a Grid |  | https://www.tensortonic.com/projects/rl-environment/rl-env-move-agent |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/sharmaabhiram1809)
 <!-- tensortonic:end -->
